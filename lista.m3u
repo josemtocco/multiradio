@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST: MultiRádio WebTVs
-#EXT-X-SESSION-DATA:DATA-ID="com.ssiptv.update",VALUE="2026-12-04 20:03 UTC"
+#EXT-X-SESSION-DATA:DATA-ID="com.ssiptv.update",VALUE="2026-12-05 05:04 UTC"
 #EXTINF:-1 tvg-id="ldnews-tv" tvg-name="Ldnews  TV" tvg-logo="https://multiradio.com.br/uploads/0c2d88f75238e2d5fd7a6a7c959d1a4f.png" group-title="WebTVs | MG",Ldnews  TV
 https://stmv3.voxtvhd.com.br/leandroenzo/leandroenzo/playlist.m3u8
 #EXTINF:-1 tvg-id="nova92-caratinga" tvg-name="Nova92 Caratinga" tvg-logo="https://www.multiradio.com.br/uploads/c9297c15fdef5252319d3f7f2c318469.png" group-title="WebTVs | MG",Nova92 Caratinga
@@ -9,6 +9,8 @@ https://stmv3.srvsh.com.br/heliononato9350/heliononato9350/playlist.m3u8
 https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
 #EXTINF:-1 tvg-id="boomerang-web-tv" tvg-name="Boomerang Web Tv" tvg-logo="https://multiradio.com.br/uploads/62c3d17ebe8ea23a72026d58a7b29f82.png" group-title="WebTVs | PI",Boomerang Web Tv
 https://srv2.zcast.com.br/redenovelas/redenovelas/playlist.m3u8
+#EXTINF:-1 tvg-id="rede-impacto-gospel-tv" tvg-name="Rede Impacto Gospel TV" tvg-logo="https://multiradio.com.br/uploads/caeadb35bb55a1b87559626bf342833d.png" group-title="WebTVs | PI",Rede Impacto Gospel TV
+https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8
 #EXTINF:-1 tvg-id="rbtw-tv" tvg-name="RBTW TV" tvg-logo="https://multiradio.com.br/uploads/45c175e7782a461a7739ef7b9eeabd77.png" group-title="WebTVs | RN",RBTW TV
 https://video01.logicahost.com.br/rbtwtv/rbtwtv/playlist.m3u8
 #EXTINF:-1 tvg-id="xtreme-tv" tvg-name="Xtreme tv" tvg-logo="https://megadownload.mxcplay.xyz/uploads/Banners/logo.jpg" group-title="WebTVs | RS",Xtreme tv
