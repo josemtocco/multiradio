@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T17:30:41.490646+00:00",
+  "updated_at": "2026-12-16T20:33:35.548296+00:00",
   "source": "https://multiradio.com.br/webtvs.php",
-  "total": 14,
+  "total": 15,
   "channels": [
     {
       "slug": "ldnews-tv",
@@ -11,7 +11,18 @@
       "logo": "https://multiradio.com.br/uploads/0c2d88f75238e2d5fd7a6a7c959d1a4f.png",
       "stream": "https://stmv3.voxtvhd.com.br/leandroenzo/leandroenzo/playlist.m3u8",
       "page_url": "https://multiradio.com.br/webtv/ldnews-tv",
-      "last_seen": "2026-12-15T17:30:00.042090+00:00",
+      "last_seen": "2026-12-16T20:32:57.932273+00:00",
+      "active": true
+    },
+    {
+      "slug": "nova92-caratinga",
+      "name": "Nova92 Caratinga",
+      "location": "Caratinga caratinga - MG",
+      "uf": "MG",
+      "logo": "https://www.multiradio.com.br/uploads/c9297c15fdef5252319d3f7f2c318469.png",
+      "stream": "https://stmv3.srvsh.com.br/heliononato9350/heliononato9350/playlist.m3u8",
+      "page_url": "https://multiradio.com.br/webtv/nova92-caratinga",
+      "last_seen": "2026-12-16T20:33:02.807187+00:00",
       "active": true
     },
     {
@@ -22,7 +33,7 @@
       "logo": "https://www.multiradio.com.br/uploads/fcc11f1f260713567e387a69392e9b67.png",
       "stream": "https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8",
       "page_url": "https://multiradio.com.br/webtv/clouding-tv",
-      "last_seen": "2026-12-15T17:29:57.964643+00:00",
+      "last_seen": "2026-12-16T20:32:55.986359+00:00",
       "active": true
     },
     {
@@ -33,7 +44,7 @@
       "logo": "https://multiradio.com.br/uploads/caeadb35bb55a1b87559626bf342833d.png",
       "stream": "https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8",
       "page_url": "https://multiradio.com.br/webtv/rede-impacto-gospel-tv",
-      "last_seen": "2026-12-15T17:30:08.423560+00:00",
+      "last_seen": "2026-12-16T20:33:05.753680+00:00",
       "active": true
     },
     {
@@ -44,7 +55,7 @@
       "logo": "https://megadownload.mxcplay.xyz/uploads/Banners/logo.jpg",
       "stream": "https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8",
       "page_url": "https://multiradio.com.br/webtv/xtreme-tv",
-      "last_seen": "2026-12-15T17:30:17.729809+00:00",
+      "last_seen": "2026-12-16T20:33:14.522805+00:00",
       "active": true
     },
     {
@@ -55,7 +66,7 @@
       "logo": "https://www.multiradio.com.br/uploads/3d3942c5e4d6ccb3b15c1474bccfb3f3.png",
       "stream": "https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8",
       "page_url": "https://multiradio.com.br/webtv/brks-tv",
-      "last_seen": "2026-12-15T17:29:55.865937+00:00",
+      "last_seen": "2026-12-16T20:32:54.037962+00:00",
       "active": true
     },
     {
@@ -66,7 +77,7 @@
       "logo": "https://megadownload.mxcplay.xyz/uploads/Banners/WhatsApp-Image-2026-08-27-at-18_48_29.jpg",
       "stream": "https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8",
       "page_url": "https://multiradio.com.br/webtv/caravana-play",
-      "last_seen": "2026-12-15T17:29:56.902839+00:00",
+      "last_seen": "2026-12-16T20:32:55.011756+00:00",
       "active": true
     },
     {
@@ -77,7 +88,7 @@
       "logo": "https://multiradio.com.br/uploads/8ca83dfd99597837f7abb5e2.jpg",
       "stream": "https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8",
       "page_url": "https://multiradio.com.br/webtv/lucas-tv",
-      "last_seen": "2026-12-15T17:30:01.076191+00:00",
+      "last_seen": "2026-12-16T20:32:58.905982+00:00",
       "active": true
     },
     {
@@ -88,7 +99,7 @@
       "logo": "https://www.multiradio.com.br/uploads/41b1c24c0cfb89f1e8fced061a7a16b4.png",
       "stream": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
       "page_url": "https://multiradio.com.br/webtv/nick-webtv",
-      "last_seen": "2026-12-15T17:30:03.188878+00:00",
+      "last_seen": "2026-12-16T20:33:00.850413+00:00",
       "active": true
     },
     {
@@ -99,7 +110,7 @@
       "logo": "https://megadownload.mxcplay.xyz/uploads/Logo-App/Sem-Título-1.jpg",
       "stream": "https://stmv1.liveplushd.com.br/tvexplosaofm/tvexplosaofm/playlist.m3u8",
       "page_url": "https://multiradio.com.br/webtv/radio-e-tv-explosaofm",
-      "last_seen": "2026-12-15T17:30:06.297453+00:00",
+      "last_seen": "2026-12-16T20:33:03.779690+00:00",
       "active": true
     },
     {
@@ -110,7 +121,7 @@
       "logo": "https://multiradio.com.br/uploads/541fd89c2bb69d0c0b28046567efedaa.png",
       "stream": "https://Stmv1.samcast.com.br/leandroantonio7386/leandroantonio7386/playlist.m3u8",
       "page_url": "https://multiradio.com.br/webtv/tv-mix-play",
-      "last_seen": "2026-12-15T17:30:12.556038+00:00",
+      "last_seen": "2026-12-16T20:33:09.648167+00:00",
       "active": true
     },
     {
@@ -121,7 +132,7 @@
       "logo": "https://megadownload.mxcplay.xyz/uploads/Banner-teste/banner-Mstv-play---2026-copiar.png",
       "stream": "https://stmv5.voxtvhd.com.br/paulinho6909/paulinho6909/playlist.m3u8",
       "page_url": "https://multiradio.com.br/webtv/tv-nova-geracao",
-      "last_seen": "2026-12-15T17:30:13.588052+00:00",
+      "last_seen": "2026-12-16T20:33:10.618589+00:00",
       "active": true
     },
     {
@@ -132,7 +143,7 @@
       "logo": "https://www.multiradio.com.br/uploads/9f98b66b6f3eeb03e975deb219f8484d.jpg",
       "stream": "https://stmv1.liveplushd.com.br/jovemtotaltv/jovemtotaltv/playlist.m3u8",
       "page_url": "https://multiradio.com.br/webtv/tv-jovem-total",
-      "last_seen": "2026-12-15T17:30:11.519354+00:00",
+      "last_seen": "2026-12-16T20:33:08.672843+00:00",
       "active": true
     },
     {
@@ -143,7 +154,7 @@
       "logo": "https://multiradio.com.br/uploads/f67190153b6d35a8ae189283.png",
       "stream": "https://stmv1.srvif.com/ferrera/ferrera/playlist.m3u8",
       "page_url": "https://multiradio.com.br/webtv/tv-pompeia",
-      "last_seen": "2026-12-15T17:30:14.619786+00:00",
+      "last_seen": "2026-12-16T20:33:11.593065+00:00",
       "active": true
     },
     {
@@ -154,7 +165,7 @@
       "logo": "https://megadownload.mxcplay.xyz/uploads/Banner-novo-do-site/banner-Mstv-play---2026.jpg",
       "stream": "https://tv02.zas.media:1936/wordingtv/wordingtv/playlist.m3u8",
       "page_url": "https://multiradio.com.br/webtv/wording-de-televisao",
-      "last_seen": "2026-12-15T17:30:16.696213+00:00",
+      "last_seen": "2026-12-16T20:33:13.551475+00:00",
       "active": true
     }
   ]
