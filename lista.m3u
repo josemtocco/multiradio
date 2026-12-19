@@ -1,14 +1,8 @@
 #EXTM3U
 #PLAYLIST: MultiRádio WebTVs
-#EXT-X-SESSION-DATA:DATA-ID="com.ssiptv.update",VALUE="2026-12-19 11:13 UTC"
-#EXTINF:-1 tvg-id="gol-maxx-tv" tvg-name="Gol Maxx tv" tvg-logo="https://www.multiradio.com.br/uploads/13adf75e0cc49e0ce61946cc305bac0a.png" group-title="WebTVs | AL",Gol Maxx tv
-https://stmv3.srvsh.com.br/danielsantos1104/danielsantos1104/chunklist_w1777897498.m3u8
+#EXT-X-SESSION-DATA:DATA-ID="com.ssiptv.update",VALUE="2026-12-19 16:13 UTC"
 #EXTINF:-1 tvg-id="ldnews-tv" tvg-name="Ldnews  TV" tvg-logo="https://multiradio.com.br/uploads/0c2d88f75238e2d5fd7a6a7c959d1a4f.png" group-title="WebTVs | MG",Ldnews  TV
 https://stmv3.voxtvhd.com.br/leandroenzo/leandroenzo/playlist.m3u8
-#EXTINF:-1 tvg-id="nova92-caratinga" tvg-name="Nova92 Caratinga" tvg-logo="https://www.multiradio.com.br/uploads/c9297c15fdef5252319d3f7f2c318469.png" group-title="WebTVs | MG",Nova92 Caratinga
-https://stmv3.srvsh.com.br/heliononato9350/heliononato9350/playlist.m3u8
-#EXTINF:-1 tvg-id="clouding-tv" tvg-name="Clouding TV" tvg-logo="https://www.multiradio.com.br/uploads/fcc11f1f260713567e387a69392e9b67.png" group-title="WebTVs | PA",Clouding TV
-https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-impacto-gospel-tv" tvg-name="Rede Impacto Gospel TV" tvg-logo="https://multiradio.com.br/uploads/caeadb35bb55a1b87559626bf342833d.png" group-title="WebTVs | PI",Rede Impacto Gospel TV
 https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8
 #EXTINF:-1 tvg-id="xtreme-tv" tvg-name="Xtreme tv" tvg-logo="https://megadownload.mxcplay.xyz/uploads/Banners/logo.jpg" group-title="WebTVs | RS",Xtreme tv
