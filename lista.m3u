@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST: MultiRádio WebTVs
-#EXT-X-SESSION-DATA:DATA-ID="com.ssiptv.update",VALUE="2026-12-22 04:46 UTC"
+#EXT-X-SESSION-DATA:DATA-ID="com.ssiptv.update",VALUE="2026-12-22 13:09 UTC"
 #EXTINF:-1 tvg-id="gol-maxx-tv" tvg-name="Gol Maxx tv" tvg-logo="https://www.multiradio.com.br/uploads/13adf75e0cc49e0ce61946cc305bac0a.png" group-title="WebTVs | AL",Gol Maxx tv
 https://stmv3.srvsh.com.br/danielsantos1104/danielsantos1104/chunklist_w1777897498.m3u8
 #EXTINF:-1 tvg-id="ldnews-tv" tvg-name="Ldnews  TV" tvg-logo="https://multiradio.com.br/uploads/0c2d88f75238e2d5fd7a6a7c959d1a4f.png" group-title="WebTVs | MG",Ldnews  TV
