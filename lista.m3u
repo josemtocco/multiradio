@@ -1,7 +1,9 @@
 #EXTM3U
 #PLAYLIST: MultiRádio WebTVs
-#EXT-X-SESSION-DATA:DATA-ID="com.ssiptv.update",VALUE="2026-12-22 22:37 UTC"
+#EXT-X-SESSION-DATA:DATA-ID="com.ssiptv.update",VALUE="2026-12-23 03:57 UTC"
 #EXTINF:-1 tvg-id="gol-maxx-tv" tvg-name="Gol Maxx tv" tvg-logo="https://www.multiradio.com.br/uploads/13adf75e0cc49e0ce61946cc305bac0a.png" group-title="WebTVs | AL",Gol Maxx tv
+https://stmv3.srvsh.com.br/danielsantos1104/danielsantos1104/chunklist_w1777897498.m3u8
+#EXTINF:-1 tvg-id="tv-jovem" tvg-name="Tv Jovem" tvg-logo="https://www.multiradio.com.br/uploads/9542352fd2ce9cec106b01c44e4b8af5.png" group-title="WebTVs | AL",Tv Jovem
 https://stmv3.srvsh.com.br/danielsantos1104/danielsantos1104/chunklist_w1777897498.m3u8
 #EXTINF:-1 tvg-id="ldnews-tv" tvg-name="Ldnews  TV" tvg-logo="https://multiradio.com.br/uploads/0c2d88f75238e2d5fd7a6a7c959d1a4f.png" group-title="WebTVs | MG",Ldnews  TV
 https://stmv3.voxtvhd.com.br/leandroenzo/leandroenzo/playlist.m3u8
